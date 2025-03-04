@@ -1,0 +1,2 @@
+# Welcome to the FES_Hardware wiki!
+**ENSURE ALL WIKI PAGES ARE WELL TITLED AND DOCUMENTED**
